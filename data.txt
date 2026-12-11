@@ -1,0 +1,2 @@
+Welcome to AJAX Programming!
+This text is loaded using XMLHttpRequest and jQuery AJAX.
